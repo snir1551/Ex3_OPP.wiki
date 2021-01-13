@@ -6,8 +6,11 @@ GraphAlgo.py implements GraphAlgoInterface interface <br />
 NodeData.py implements NodeDataInterface interface <br />
 
 # PART 1
-At this part, we create class DiGraph.py that implements GraphInterface abstract that represents an interface that represent a directed Weighted Graph <br />
+At this part, we create class DiGraph.py that implements GraphInterface abstract that represents an interface that represent a directed Weighted Graph.
+<br />
 At This section we deals with the structure of the vertices,edges,weight and neighbors of the nodes <br />
+<br />
+<br />
 The vertex that represents a node in a graph. Each node has its own weight, id and position and info,counter_edges_in,counter_edges_out. <br />
 The graph represents a directional weighted graph. Each graph builds from nodes that are connected by edges.(dictEdgeOut and dictEdgeIn) <br />
 unit test.<br />
