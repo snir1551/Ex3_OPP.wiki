@@ -1,4 +1,6 @@
-### This class GraphAlgo.py that implements GraphAlgo abstract that represents an interface that represent futnction and algorithms on the graph. example of the algorithms: shortest path, connected component and more .
+### This class GraphAlgo.py that implements GraphAlgo abstract that represents an interface that represent futnction and algorithms on the graph. 
+<br />
+example of the algorithms: shortest path, connected component and more .
 <br />
 <br />
 
