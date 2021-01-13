@@ -1,5 +1,5 @@
 ###  The graph represents a directional weighted graph. <br />
-Each graph builds from nodes that are connected by edges.(dictEdgeOut and dictEdgeIn)
+### Each graph builds from nodes that are connected by edges.(dictEdgeOut and dictEdgeIn)
 <br />
 <br />
 
