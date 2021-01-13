@@ -11,14 +11,19 @@ The vertex that represents a node in a graph. Each node has its own weight, id a
 The graph represents a directional weighted graph. Each graph builds from nodes that are connected by edges.(dictEdgeOut and dictEdgeIn)
 unit test.
 
-#Part 2:
+# Part 2:
 At this part, we create class GraphAlgo.py that implements GraphAlgo abstract that represents an interface that represent futnction and algorithms on the graph. example of the algorithms: shortest path, connected component and more .
 In addition, the ability to plot graph(The Visual painting of the graph) and saving the graph to a json format and loading a graph from a json format
 unit test.
 
-#Part 3:
+# Part 3:
 At this project we comparing the graph performance vs NetworkX library and The java implementation from Ex2. the results:
 
-<img src="pic_trulli.jpg" alt="Italian Trulli">
-<img src="pic_trulli.jpg" alt="Italian Trulli">
-<img src="pic_trulli.jpg" alt="Italian Trulli">
+<img src="https://github.com/snir1551/Ex3_OPP/blob/master/resource/connected_component.JPG" alt="connected component">
+<img src="https://github.com/snir1551/Ex3_OPP/blob/master/resource/connected_components.JPG" alt="connected components">
+<img src="https://github.com/snir1551/Ex3_OPP/blob/master/resource/shortestpath.JPG" alt="shortest path">
+
+# Project structure:
+<img src="https://github.com/snir1551/Ex3_OPP/blob/master/resource/diagram.png" alt="UML">
+
+
