@@ -1,9 +1,9 @@
-This projects has 3 parts.
+This projects has 3 parts. <br />
 
-have 3 abstract class that represents an interface : GraphAlgoInterface.py ,GraphInterface.py , NodeDataInterface.py
-DiGraph.py implements GraphInterface interface
-GraphAlgo.py implements GraphAlgoInterface interface
-NodeData.py implements NodeDataInterface interface
+have 3 abstract class that represents an interface : GraphAlgoInterface.py ,GraphInterface.py , NodeDataInterface.py <br />
+DiGraph.py implements GraphInterface interface <br />
+GraphAlgo.py implements GraphAlgoInterface interface <br />
+NodeData.py implements NodeDataInterface interface <br />
 
 # PART 1
 At this part, we create class DiGraph.py that implements GraphInterface abstract that represents an interface that represent a directed Weighted Graph <br />
