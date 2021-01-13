@@ -10,9 +10,10 @@ At this part, we create class DiGraph.py that implements GraphInterface abstract
 <br />
 At This section we deals with the structure of the vertices,edges,weight and neighbors of the nodes <br />
 <br />
-<br />
 The vertex that represents a node in a graph. Each node has its own weight, id and position and info,counter_edges_in,counter_edges_out. <br />
+<br />
 The graph represents a directional weighted graph. Each graph builds from nodes that are connected by edges.(dictEdgeOut and dictEdgeIn) <br />
+<br />
 unit test.<br />
 
 # Part 2:
