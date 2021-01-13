@@ -1,0 +1,24 @@
+This projects has 3 parts and have 3 abstract class that represents an interface : GraphAlgoInterface.py ,GraphInterface.py , NodeDataInterface.py
+
+DiGraph.py implements GraphInterface interface
+GraphAlgo.py implements GraphAlgoInterface interface
+NodeData.py implements NodeDataInterface interface
+
+#PART ONE
+At this part, we create class DiGraph.py that implements GraphInterface abstract that represents an interface that represent a directed Weighted Graph
+At This section we deals with the structure of the vertices,edges,weight and neighbors of the nodes
+The vertex that represents a node in a graph. Each node has its own weight, id and position and info,counter_edges_in,counter_edges_out.
+The graph represents a directional weighted graph. Each graph builds from nodes that are connected by edges.(dictEdgeOut and dictEdgeIn)
+unit test.
+
+#Part 2:
+At this part, we create class GraphAlgo.py that implements GraphAlgo abstract that represents an interface that represent futnction and algorithms on the graph. example of the algorithms: shortest path, connected component and more .
+In addition, the ability to plot graph(The Visual painting of the graph) and saving the graph to a json format and loading a graph from a json format
+unit test.
+
+#Part 3:
+At this project we comparing the graph performance vs NetworkX library and The java implementation from Ex2. the results:
+
+<img src="pic_trulli.jpg" alt="Italian Trulli">
+<img src="pic_trulli.jpg" alt="Italian Trulli">
+<img src="pic_trulli.jpg" alt="Italian Trulli">
