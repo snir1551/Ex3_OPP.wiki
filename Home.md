@@ -1,6 +1,7 @@
 This projects has 3 parts. <br />
 
-have 3 abstract class that represents an interface : GraphAlgoInterface.py ,GraphInterface.py , NodeDataInterface.py <br />
+At this project have 3 abstract class that represents an interface : GraphAlgoInterface.py ,GraphInterface.py , NodeDataInterface.py <br />
+<br />
 DiGraph.py implements GraphInterface interface <br />
 GraphAlgo.py implements GraphAlgoInterface interface <br />
 NodeData.py implements NodeDataInterface interface <br />
@@ -9,11 +10,8 @@ NodeData.py implements NodeDataInterface interface <br />
 At this part, we create class DiGraph.py that implements GraphInterface abstract that represents an interface that represent a directed Weighted Graph.
 <br />
 At This section we deals with the structure of the vertices,edges,weight and neighbors of the nodes <br />
-<br />
 The vertex that represents a node in a graph. Each node has its own weight, id and position and info,counter_edges_in,counter_edges_out. <br />
-<br />
 The graph represents a directional weighted graph. Each graph builds from nodes that are connected by edges.(dictEdgeOut and dictEdgeIn) <br />
-<br />
 unit test.<br />
 
 # Part 2:
