@@ -1,11 +1,11 @@
-# This projects has 3 parts.
+This projects has 3 parts.
 
 have 3 abstract class that represents an interface : GraphAlgoInterface.py ,GraphInterface.py , NodeDataInterface.py
 DiGraph.py implements GraphInterface interface
 GraphAlgo.py implements GraphAlgoInterface interface
 NodeData.py implements NodeDataInterface interface
 
-# PART ONE
+# PART 1
 At this part, we create class DiGraph.py that implements GraphInterface abstract that represents an interface that represent a directed Weighted Graph
 At This section we deals with the structure of the vertices,edges,weight and neighbors of the nodes
 The vertex that represents a node in a graph. Each node has its own weight, id and position and info,counter_edges_in,counter_edges_out.
