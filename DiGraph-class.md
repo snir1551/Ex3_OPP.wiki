@@ -1,4 +1,7 @@
-##  The graph represents a directional weighted graph. Each graph builds from nodes that are connected by edges.(dictEdgeOut and dictEdgeIn)
+###  The graph represents a directional weighted graph. Each graph builds from nodes that are connected by edges.(dictEdgeOut and dictEdgeIn)
+<br />
+<br />
+<br />
 
 
 # DiGraph class
