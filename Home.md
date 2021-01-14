@@ -1,7 +1,6 @@
-This projects has 3 parts. <br />
+### This projects has 3 parts. <br />
 
 At this project have 3 abstract class that represents an interface : GraphAlgoInterface.py ,GraphInterface.py , NodeDataInterface.py <br />
-<br />
 DiGraph.py implements GraphInterface interface <br />
 GraphAlgo.py implements GraphAlgoInterface interface <br />
 NodeData.py implements NodeDataInterface interface <br />
