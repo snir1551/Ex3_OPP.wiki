@@ -41,9 +41,9 @@ At this project we comparing the graph performance vs NetworkX library and The j
 
 <img src="https://github.com/snir1551/Ex3_OPP/blob/master/resource/connected_component.JPG" alt="connected component">
 <img src="https://github.com/snir1551/Ex3_OPP/blob/master/resource/connected_components.JPG" alt="connected components">
-<img src="https://github.com/snir1551/Ex3_OPP/blob/master/resource/shortestpath.JPG" alt="shortest path">
+<img src="https://github.com/snir1551/Ex3_OPP/blob/master/resource/shortest_path.JPG" alt="shortest path">
 
 # Project structure:
-<img src="https://github.com/snir1551/Ex3_OPP/blob/master/resource/diagram.png" alt="UML">
+<img src="https://github.com/snir1551/Ex3_OPP/blob/master/resource/uml.png" alt="UML">
 
 
