@@ -1,7 +1,7 @@
 ### NodeData 
 
 This class represents a node in a graph.<br />
-Each node has its own weight, id and position and<br />
+Each node has its own weight, id and position ,info, counter_edges_out and counter_edges_in  <br />
 <br />
 
 <br />
