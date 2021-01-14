@@ -3,7 +3,7 @@
 This class represents a node in a graph.<br />
 Each node has its own weight, id and position and<br />
 <br />
-### Data Structor & Fields:<br />
+
 <br />
 int key that represents the id of the vertex.<br />
 tuple pos that represents the position of the vertex.<br />
@@ -12,7 +12,7 @@ str info that which used for dijkstra algorithm<br />
 int counter_edges_in which represents all of the edges coming in the vertex.<br />
 int counter_edges_out  which represents all of the edges coming out of the vertex.<br />
 <br />
-### Functions:<br />
+### Functions:
 <br />
 get_key- return the key (id) associated with this node.<br />
 get_pos- return the location of this node<br />
