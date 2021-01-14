@@ -1,6 +1,7 @@
 ### This projects has 3 parts. <br />
 
-At this project have 3 abstract class that represents an interface : GraphAlgoInterface.py ,GraphInterface.py , NodeDataInterface.py <br />
+At this project have 3 abstract class that represents an interface :<br />
+ GraphAlgoInterface.py ,GraphInterface.py , NodeDataInterface.py <br />
 DiGraph.py implements GraphInterface interface <br />
 GraphAlgo.py implements GraphAlgoInterface interface <br />
 NodeData.py implements NodeDataInterface interface <br />
@@ -12,11 +13,8 @@ At this project have 3 abstract class that represents an interface : GraphAlgoIn
 DiGraph.py implements GraphInterface interface <br />
 GraphAlgo.py implements GraphAlgoInterface interface <br />
 NodeData.py implements NodeDataInterface interface <br />
-
 we created Directed Weighted Graph but in python instead of java, and add a new methods(strong connected components etc) <br />
-
 we added the ability to plot graph and saving the graph to a json format and loading a graph from a json format. <br />
- 
 Comparing the graph performance vs NetworkX library and The java implementation from Ex2. <br />
 
 # PART 1
