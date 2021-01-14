@@ -12,4 +12,4 @@ Processor: Intel(R) Core(TM) i7-770U @ 3.60GHz <br />
 
 <img src="https://github.com/snir1551/Ex3_OPP/blob/master/resource/connected_component.JPG" alt="connected component">
 <img src="https://github.com/snir1551/Ex3_OPP/blob/master/resource/connected_components.JPG" alt="connected components">
-<img src="https://github.com/snir1551/Ex3_OPP/blob/master/resource/shortestpath.JPG" alt="shortest path">
+<img src="https://github.com/snir1551/Ex3_OPP/blob/master/resource/shortest_path.JPG" alt="shortest path">
