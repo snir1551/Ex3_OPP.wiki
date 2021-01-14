@@ -5,6 +5,8 @@
 Dijkstra's algorithm is an algorithm for finding the shortest paths between nodes in a graph. <br />
 Dijkstra Shortest Path Algorithm - (see at: https://en.wikipedia.org/wiki/Dijkstra%27s_algorithm). <br />
 
+![Dijkstra_Animation (1)](https://user-images.githubusercontent.com/57791415/104537286-59c6a700-5622-11eb-8f9b-cb9b8f2fb263.gif)
+
 
 Trajan's SCC Iterative Algorithm -  Finds the Strongly Connected Component(SCC) in the graph. <br />
 (see at: https://en.wikipedia.org/wiki/Tarjan%27s_strongly_connected_components_algorithm). <br />
