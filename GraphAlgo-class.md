@@ -11,6 +11,9 @@ Dijkstra Shortest Path Algorithm - (see at: https://en.wikipedia.org/wiki/Dijkst
 Trajan's SCC Iterative Algorithm -  Finds the Strongly Connected Component(SCC) in the graph. <br />
 (see at: https://en.wikipedia.org/wiki/Tarjan%27s_strongly_connected_components_algorithm). <br />
 
+![Tarjan's_Algorithm_Animation](https://user-images.githubusercontent.com/57791415/104537352-7ebb1a00-5622-11eb-8668-86510690cf31.gif)
+
+
 # GraphAlgo class 
 | Method  | Description  |
 | :------ |:-------------| 
