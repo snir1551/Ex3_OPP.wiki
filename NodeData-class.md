@@ -12,7 +12,8 @@ str info that which used for dijkstra algorithm<br />
 int counter_edges_in which represents all of the edges coming in the vertex.<br />
 int counter_edges_out  which represents all of the edges coming out of the vertex.<br />
 <br />
-### Functions:
+
+Functions:
 <br />
 get_key- return the key (id) associated with this node.<br />
 get_pos- return the location of this node<br />
